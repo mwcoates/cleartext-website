@@ -24,7 +24,7 @@ export default function AudioPlayer({
             {episodeTitle}
           </span>
         </div>
-        <div className="flex items-center gap-3 text-xs text-[#555] font-mono">
+        <div className="flex items-center gap-3 text-xs text-[#888] font-mono">
           <span>{formatDuration(durationSeconds)}</span>
           <span>·</span>
           <span>{formatFileSize(fileSizeBytes)}</span>
@@ -45,7 +45,7 @@ export default function AudioPlayer({
         <a
           href={audioUrl}
           download
-          className="text-xs text-[#555] hover:text-[#e8e8e8] transition-colors flex items-center gap-1"
+          className="text-xs text-[#888] hover:text-[#e8e8e8] transition-colors flex items-center gap-1"
         >
           <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor">
             <path d="M5 20h14v-2H5v2zm7-18L5.33 9h3.84v4h5.66V9h3.84L12 2z" />

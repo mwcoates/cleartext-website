@@ -56,7 +56,7 @@ export default async function AiEpisodePage({ params }: Props) {
       <nav className="mb-8">
         <Link
           href="/?feed=ai"
-          className="text-[#555] hover:text-[#aaa] text-sm transition-colors flex items-center gap-1"
+          className="text-[#888] hover:text-[#e8e8e8] text-sm transition-colors flex items-center gap-1"
         >
           ← AI Revolution
         </Link>
@@ -80,7 +80,7 @@ export default async function AiEpisodePage({ params }: Props) {
           {episode.title}
         </h1>
 
-        <p className="text-[#555] text-sm">
+        <p className="text-[#888] text-sm">
           {formatDate(episode.date)}
           <span className="mx-2">·</span>
           {formatDuration(episode.duration_seconds)}
@@ -99,12 +99,12 @@ export default async function AiEpisodePage({ params }: Props) {
 
       {/* Subscribe CTA */}
       <div className="mb-10 p-4 border border-[#1a1a1a] rounded-xl bg-[#0f0f0f]/50 flex flex-col gap-3">
-        <p className="text-[#666] text-sm">
+        <p className="text-[#999] text-sm">
           Enjoy the show? Subscribe to never miss an episode.
         </p>
         <div className="flex flex-col sm:flex-row items-start sm:items-center gap-3">
           <SubscribeButtons compact podcast="ai" />
-          <span className="text-[#333] text-xs hidden sm:block">or</span>
+          <span className="text-[#666] text-xs hidden sm:block">or</span>
           <EmailSignup compact podcast="ai" />
         </div>
       </div>
@@ -112,7 +112,7 @@ export default async function AiEpisodePage({ params }: Props) {
       {/* Show Notes */}
       {episode.show_notes_html && (
         <section>
-          <h2 className="text-[#444] text-xs font-semibold uppercase tracking-widest mb-6">
+          <h2 className="text-[#777] text-xs font-semibold uppercase tracking-widest mb-6">
             Show Notes
           </h2>
           <div
@@ -127,8 +127,8 @@ export default async function AiEpisodePage({ params }: Props) {
         <div>
           {prevEpisode && (
             <Link href={`/ai/episodes/${getEpisodeSlug(prevEpisode)}`} className="group block">
-              <span className="text-xs text-[#444] uppercase tracking-wider">← Previous</span>
-              <p className="text-[#666] text-sm mt-1 group-hover:text-[#e8e8e8] transition-colors line-clamp-2">
+              <span className="text-xs text-[#777] uppercase tracking-wider">← Previous</span>
+              <p className="text-[#999] text-sm mt-1 group-hover:text-[#e8e8e8] transition-colors line-clamp-2">
                 {prevEpisode.title}
               </p>
             </Link>
@@ -137,8 +137,8 @@ export default async function AiEpisodePage({ params }: Props) {
         <div className="text-right">
           {nextEpisode && (
             <Link href={`/ai/episodes/${getEpisodeSlug(nextEpisode)}`} className="group block">
-              <span className="text-xs text-[#444] uppercase tracking-wider">Next →</span>
-              <p className="text-[#666] text-sm mt-1 group-hover:text-[#e8e8e8] transition-colors line-clamp-2">
+              <span className="text-xs text-[#777] uppercase tracking-wider">Next →</span>
+              <p className="text-[#999] text-sm mt-1 group-hover:text-[#e8e8e8] transition-colors line-clamp-2">
                 {nextEpisode.title}
               </p>
             </Link>

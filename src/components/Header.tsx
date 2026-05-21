@@ -19,7 +19,7 @@ export default function Header() {
           </span>
         </Link>
 
-        <nav className="flex items-center gap-6 text-sm text-[#666]">
+        <nav className="flex items-center gap-6 text-sm text-[#999]">
           <Link href="/#episodes" className="hover:text-[#e8e8e8] transition-colors">
             episodes
           </Link>

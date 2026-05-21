@@ -6,12 +6,12 @@ export default function Footer() {
       <div className="max-w-5xl mx-auto px-6 py-12 flex flex-col md:flex-row items-center justify-between gap-6">
         <div>
           <p className="text-[#00ff87] font-semibold">cleartext_</p>
-          <p className="text-[#555] text-sm mt-1">
+          <p className="text-[#888] text-sm mt-1">
             Daily cybersecurity briefing for security leaders.
           </p>
         </div>
 
-        <div className="flex items-center gap-8 text-sm text-[#555]">
+        <div className="flex items-center gap-8 text-sm text-[#999]">
           <Link href="/" className="hover:text-[#e8e8e8] transition-colors">
             episodes
           </Link>
@@ -35,7 +35,7 @@ export default function Footer() {
         </div>
       </div>
 
-      <div className="border-t border-[#1a1a1a] py-4 text-center text-[#444] text-xs">
+      <div className="border-t border-[#1a1a1a] py-4 text-center text-[#777] text-xs">
         © {new Date().getFullYear()} Cleartext. New episodes Monday–Saturday.
       </div>
     </footer>

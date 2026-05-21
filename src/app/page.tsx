@@ -177,7 +177,7 @@ export default async function Home({
       {/* ── All Episodes ── */}
       {rest.length > 0 && (
         <section className="max-w-5xl mx-auto px-6 pt-12 pb-8">
-          <h2 className="text-[#444] text-xs font-semibold uppercase tracking-widest mb-5">
+          <h2 className="text-[#777] text-xs font-semibold uppercase tracking-widest mb-5">
             Previous Episodes
           </h2>
           <div className="space-y-3">
@@ -191,7 +191,7 @@ export default async function Home({
       {/* ── Empty state for AI (no episodes yet) ── */}
       {!isCyber && episodes.length === 0 && (
         <section className="max-w-5xl mx-auto px-6 pt-14 pb-8 text-center">
-          <p className="text-[#444] text-sm">
+          <p className="text-[#777] text-sm">
             First episode coming soon. Subscribe to be notified.
           </p>
         </section>
