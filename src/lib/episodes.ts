@@ -57,9 +57,14 @@ export function formatDuration(seconds: number): string {
   return `${m}:${s.toString().padStart(2, "0")}`;
 }
 
+/** Calendar date as published (PT), ignoring the time/offset so it never shifts a day. */
+function episodeDay(isoDate: string): Date {
+  return new Date(`${isoDate.split("T")[0]}T12:00:00Z`);
+}
+
 /** Format an ISO date string as "Friday, March 6, 2026" */
 export function formatDate(isoDate: string): string {
-  return new Date(isoDate).toLocaleDateString("en-US", {
+  return episodeDay(isoDate).toLocaleDateString("en-US", {
     weekday: "long",
     year: "numeric",
     month: "long",
@@ -70,7 +75,7 @@ export function formatDate(isoDate: string): string {
 
 /** Short date: "Mar 6, 2026" */
 export function formatDateShort(isoDate: string): string {
-  return new Date(isoDate).toLocaleDateString("en-US", {
+  return episodeDay(isoDate).toLocaleDateString("en-US", {
     year: "numeric",
     month: "short",
     day: "numeric",
