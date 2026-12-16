@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     apple: "/logo.png",
   },
   description:
-    "Daily cybersecurity news and analysis for CISOs and security leaders. New episodes every weekday morning.",
+    "Daily cybersecurity news and analysis for Security Leaders. New episodes every weekday morning.",
   openGraph: {
     type: "website",
     url: "https://cleartext.fm",

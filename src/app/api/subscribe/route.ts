@@ -16,7 +16,7 @@ const CYBER_WELCOME_HTML = `<!DOCTYPE html>
 <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"></head>
 <body style="margin:0;padding:0;background:#0f172a;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;">
   <div style="display:none;font-size:1px;color:#0f172a;line-height:1px;max-height:0;max-width:0;opacity:0;overflow:hidden;mso-hide:all;">
-    Welcome to Cleartext — your daily cybersecurity briefing for CISOs and security leaders starts tomorrow morning.
+    Welcome to Cleartext — your daily cybersecurity briefing for Security Leaders starts tomorrow morning.
   </div>
   <table width="100%" cellpadding="0" cellspacing="0" style="background:#0f172a;">
     <tr>
@@ -44,7 +44,7 @@ const CYBER_WELCOME_HTML = `<!DOCTYPE html>
                 You&rsquo;re in. 🎉
               </div>
               <p style="margin:0 0 14px;font-size:16px;color:#94a3b8;line-height:1.6;">
-                Every weekday morning you&rsquo;ll get the Cleartext daily briefing in your inbox &mdash; the top security stories, what they mean for CISOs, and links to go deeper.
+                Every weekday morning you&rsquo;ll get the Cleartext daily briefing in your inbox &mdash; the top security stories, what they mean for Security Leaders, and links to go deeper.
               </p>
               <p style="margin:0;font-size:16px;color:#94a3b8;line-height:1.6;">
                 Synthesized from 16 leading publications including Krebs, Wired, BleepingComputer, and CISA &mdash; so you don&rsquo;t have to read them all.

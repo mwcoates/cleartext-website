@@ -104,7 +104,7 @@ export default async function Home({
                   cleartext<span className="text-[#00ff87]">:Cyber</span><span className="text-[#00ff87] animate-pulse">_</span>
                 </h1>
                 <p className="text-base sm:text-lg text-[#aaa] mb-8 leading-relaxed max-w-lg mx-auto">
-                  Daily cybersecurity briefing for CISOs and security leaders —
+                  Daily cybersecurity briefing for Security Leaders —
                   synthesized from 16 leading publications every morning.
                 </p>
               </>

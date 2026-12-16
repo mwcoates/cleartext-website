@@ -6,7 +6,7 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "About",
   description:
-    "About Cleartext — daily AI-generated cybersecurity briefing for CISOs and security leaders.",
+    "About Cleartext — daily AI-generated cybersecurity briefing for Security Leaders.",
 };
 
 export default function AboutPage() {
@@ -24,7 +24,7 @@ export default function AboutPage() {
         <div>
           <h1 className="text-4xl font-bold text-white mb-3">About Cleartext</h1>
           <p className="text-slate-400 text-lg leading-relaxed">
-            A daily cybersecurity briefing for CISOs, security leaders, and
+            A daily cybersecurity briefing for Security Leaders and
             anyone who needs to stay current on the threat landscape — without
             spending an hour reading headlines.
           </p>
@@ -66,8 +66,8 @@ export default function AboutPage() {
             },
             {
               icon: "🎯",
-              title: "CISO Lens",
-              desc: "Every story includes why it matters to security leaders — not just what happened.",
+              title: "Security Leader Lens",
+              desc: "Every story includes why it matters to Security Leaders — not just what happened.",
             },
             {
               icon: "📝",
